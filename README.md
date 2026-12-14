@@ -1,25 +1,27 @@
+[![Portfolio de Maël Mike Zinsou](https://mael8zinsou.github.io/assets/apercu.png)](https://mael8zinsou.github.io)
+
 # Maël Mike Zinsou
 
 **Data Engineer · Data Scientist** · pipelines fiables, IA générative sourcée, industrialisation
 Île-de-France · disponible immédiatement · mobile dans toute la France métropolitaine
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-mael8zinsou.github.io-D9A441?logo=githubpages&logoColor=white)](https://mael8zinsou.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Maël_Mike_Zinsou-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mael-mike-zinsou-data-engineer/)
 [![Email](https://img.shields.io/badge/Email-maelmike.zinsou%40gmail.com-1F3A5F?logo=gmail&logoColor=white)](mailto:maelmike.zinsou@gmail.com)
 
 *Data Engineer and Data Scientist based near Paris, looking for a first full-time role in data or AI. Reliable pipelines, grounded LLM systems (RAG), CI/CD and monitoring.*
 
-Un an de data engineering à la DGFiP, sur des données fiscales couvertes par le secret : SQL avancé, fiabilisation des données et restitution à des équipes métier. Sur mes projets, je construis des plateformes de données et des systèmes d'IA générative testés, supervisés et documentés, et je mesure ce que j'affirme.
+Seize mois de data engineering à la DGFiP, sur des données fiscales couvertes par le secret : SQL avancé, fiabilisation des données et restitution à des équipes métier. Sur mes projets, je construis des plateformes de données et des systèmes d'IA générative testés, supervisés et documentés, et je mesure ce que j'affirme.
 
 ## Projets phares
 
 | Projet | Ce qu'il démontre | Stack |
 |---|---|---|
 | [RAG fiscal](https://github.com/Mael8zinsou/rag-fiscal) | Questions-réponses sourcées sur la doctrine fiscale (BOFiP) : recherche hybride et reranking, citations vérifiées, abstention, prompts versionnés en A/B, évaluation en CI, supervision et traces | Qdrant, sentence-transformers, Gemini, FastAPI, Prometheus, OpenTelemetry |
-| [GameLens](https://github.com/Mael8zinsou/gamelens-bloc4_0) | Plateforme de données temps réel et batch : 29 contrats de qualité testés en négatif, exactly-once démontré par rejeu, CI à six étages, supervision définie en code | Kafka, Airflow 3, dbt, Snowflake, Snowpark, PostgreSQL |
+| [GameLens](https://github.com/Mael8zinsou/gamelens) · [démo](https://mael8zinsou.github.io/gamelens/) | Popularité de 150 jeux mesurée chaque heure (Steam et Twitch). Plateforme temps réel et batch : 29 contrats de qualité testés en négatif, exactly-once démontré par rejeu, CI à six étages, supervision définie en code | Kafka, Airflow 3, dbt, Snowflake, Snowpark, PostgreSQL |
 | [NBA Predictor](https://github.com/Mael8zinsou/nba-predictor) | Industrialisation MLOps d'une application ML sur Kubernetes : image distroless, NetworkPolicies zero-trust, secrets chiffrés, alertes versionnées | Kubernetes, Helm, Airflow, MLflow, Prometheus, Grafana |
-| [Veille emploi data](https://github.com/Mael8zinsou/veille-emploi-data) | Ingestion de 8 sources (API et ATS), dédoublonnage multi-sources, scoring, exécution quotidienne planifiée | Python, SQLite, GitHub Actions |
 | [TMDB](https://github.com/Mael8zinsou/tmdb-data-pipeline) | Pipeline ELT distribué : 12 modèles dbt, 51 tests, 7 services en une commande | PySpark, MinIO, Snowflake, dbt, Airflow |
-| [InfoTrafic](https://github.com/Mael8zinsou/Info_Trafic) | MLOps de bout en bout : déploiement blue-green, test en ombre, suivi de la dérive (projet d'équipe) | FastAPI, scikit-learn, Prometheus, Grafana |
+| [InfoTrafic](https://github.com/Mael8zinsou/Info_Trafic) · [carte](https://mael8zinsou.github.io/Info_Trafic/) | Prévision du taux d'occupation de 40 axes parisiens à 1-24 h, réentraînée chaque matin : 6,1 points d'erreur à 1 h contre 7,7 pour la méthode naïve, 88 % des pics signalés. Refonte menée seul d'un projet d'équipe, après avoir trouvé une fuite de la cible dans la V1 | scikit-learn, FastAPI, GitHub Actions, Prometheus, Grafana |
 | [Mail Track AI](https://github.com/Mael8zinsou/Mail_track_AI) | Classement automatique de mails par LLM, planifié et sans serveur | Gemini API, Gmail API, GitHub Actions |
 
 ## Stack
@@ -40,5 +42,5 @@ Un an de data engineering à la DGFiP, sur des données fiscales couvertes par l
 
 ## En ce moment
 
-- Je prépare la certification **Databricks Certified Data Engineer Associate** (examen le 9 novembre 2026).
+- Je prépare la certification **Databricks Certified Data Engineer Associate**.
 - Je recherche mon **premier poste dans la data ou l'IA** (Data Engineer, Data Scientist, AI Engineer), partout en France métropolitaine.
