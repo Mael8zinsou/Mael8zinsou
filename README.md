@@ -42,5 +42,4 @@ Seize mois de data engineering à la DGFiP, sur des données fiscales couvertes 
 
 ## En ce moment
 
-- Je prépare la certification **Databricks Certified Data Engineer Associate**.
 - Je recherche mon **premier poste dans la data ou l'IA** (Data Engineer, Data Scientist, AI Engineer), partout en France métropolitaine.
