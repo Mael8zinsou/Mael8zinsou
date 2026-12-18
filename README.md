@@ -1,13 +1,13 @@
 # Maël Mike Zinsou
 
 **Data Engineer · Data Scientist** · pipelines fiables, IA générative sourcée, industrialisation
-Île-de-France · disponible immédiatement · mobile dans toute la France métropolitaine
+Île-de-France · disponible immédiatement · mobile dans toute la France · ouvert à l'international
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-mael8zinsou.github.io-D9A441?logo=githubpages&logoColor=white)](https://mael8zinsou.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Maël_Mike_Zinsou-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mael-mike-zinsou-data-engineer/)
 [![Email](https://img.shields.io/badge/Email-maelmike.zinsou%40gmail.com-1F3A5F?logo=gmail&logoColor=white)](mailto:maelmike.zinsou@gmail.com)
 
-*Data Engineer and Data Scientist based near Paris, looking for a first full-time role in data or AI. Reliable pipelines, grounded LLM systems (RAG), CI/CD and monitoring.*
+*Data Engineer and Data Scientist based near Paris, looking for a first full-time role in data or AI, in France or abroad. Reliable pipelines, grounded LLM systems (RAG), CI/CD and monitoring.*
 
 Seize mois de data engineering à la DGFiP, sur des données fiscales couvertes par le secret : SQL avancé, fiabilisation des données et restitution à des équipes métier. Sur mes projets, je construis des plateformes de données et des systèmes d'IA générative testés, supervisés et documentés, et je mesure ce que j'affirme.
 
@@ -42,4 +42,4 @@ Seize mois de data engineering à la DGFiP, sur des données fiscales couvertes 
 
 ## En ce moment
 
-- Je recherche mon **premier poste dans la data ou l'IA** (Data Engineer, Data Scientist, AI Engineer), partout en France métropolitaine.
+- Je recherche mon **premier poste dans la data ou l'IA** (Data Engineer, Data Scientist, AI Engineer), partout en France et ouvert à l'international.
