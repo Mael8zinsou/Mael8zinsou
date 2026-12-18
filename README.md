@@ -11,6 +11,8 @@
 
 Seize mois de data engineering à la DGFiP, sur des données fiscales couvertes par le secret : SQL avancé, fiabilisation des données et restitution à des équipes métier. Sur mes projets, je construis des plateformes de données et des systèmes d'IA générative testés, supervisés et documentés, et je mesure ce que j'affirme.
 
+🎧 Pas le temps de tout lire ? Lancez la [visite guidée de mon portfolio](https://mael8zinsou.github.io/?visite) : les projets défilent seuls, section par section, en musique ([English version](https://mael8zinsou.github.io/en/?visite)).
+
 ## Projets phares
 
 | Projet | Ce qu'il démontre | Stack |
